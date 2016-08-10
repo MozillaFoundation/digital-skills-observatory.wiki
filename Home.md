@@ -13,10 +13,18 @@ Information here is more detailed than (and cross-posted on) [the blog](https://
 * [Support Tools](https://docs.google.com/document/d/10lN2ZwH3GWjMQ9JYKscPkvpzhSoTmp8TdV-8FtufBE8/edit#heading=h.widhqpdeasq)
 * [Content](https://docs.google.com/document/d/1ag31ZdM4zJIgWDmNyJULHOtPI0eVXtr-mS9tiOeMYKY/edit#)
 
-# Intervention Curricula
-* [Intervention 1: The Smartphone Ecosystem](https://chadsansing.github.io/curriculum-testing/kenya-dso-interventions/01-intervention-one.html)
-* [Intervention 2: All About Accounts](https://chadsansing.github.io/curriculum-testing/kenya-dso-interventions/02-intervention-two.html)
-* [Intervention 4: Exploring, Searching, and Downloading](http://docs.google.com/document/d/1YLyWA2fhuBG0pckhfEjr4eUzXEN1682VVVM14ee8A9M/edit) (Draft, In progress)
+# Interventions
+
+
+## Intervention 1
+* [Curriculum 1: The Smartphone Ecosystem](https://chadsansing.github.io/curriculum-testing/kenya-dso-interventions/01-intervention-one.html)
+
+## Intervention 2
+* [Curriculum 2: All About Accounts](https://chadsansing.github.io/curriculum-testing/kenya-dso-interventions/02-intervention-two.html)
+
+## Intervention 4
+* [Curriculum 4: Exploring, Searching, and Downloading](http://docs.google.com/document/d/1YLyWA2fhuBG0pckhfEjr4eUzXEN1682VVVM14ee8A9M/edit) (Draft, In progress)
+* [Reporting guide](https://docs.google.com/a/mozillafoundation.org/forms/d/1oOlg0RqbuBPGcO_jNstmB5MH9rVqNIU5qgmFbBuOQWM)
 
 # Jisort
 * [Jisort-Analytics](Jisort Analytics): Information about the analytics collection engine within Jisort and how to retrieve the data from phones
