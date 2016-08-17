@@ -10,6 +10,7 @@ Information here is more detailed than (and cross-posted on) [the blog](https://
 * [Fact Sheet](DSO-Chat-Bot-Fact-Sheet): One-page description of the project
 
 ## Planning Documents
+* [Proposal](https://docs.google.com/document/d/1e00UK6mLyMUdjlnhjhGNgeKgj0jX7pGI0clcmsovdKQ/edit#)
 * [Personnel](https://docs.google.com/document/d/1VS6cVwaPQvfpLyqEMXj8xxpOuvXmgAMI5IE2t485Nms/edit#)
 * [Operating Procedures](https://docs.google.com/document/d/1k7hUEzJRnfTz3r_wlFV3f5AtifWJ0lKgRkKZOk8reqY/edit#heading=h.ml2uy0hjmnaf)
 * [Support Tools](https://docs.google.com/document/d/10lN2ZwH3GWjMQ9JYKscPkvpzhSoTmp8TdV-8FtufBE8/edit#heading=h.widhqpdeasq)
