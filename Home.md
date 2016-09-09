@@ -2,6 +2,10 @@ Welcome to the Digital Skills Observatory wiki!
 
 Information here is more detailed than (and cross-posted on) [the blog](https://mozilla-foundation-research.herokuapp.com/tag/digital-skills-observatory) or [the website](mzl.la/dso).
 
+# Media
+* [Photos from Intervention 2](https://www.flickr.com/photos/140095334@N06/albums/72157672531810252)
+* [Photos from Intervention 4](https://www.flickr.com/photos/140095334@N06/albums/72157673541783176)
+
 # Meeting Notepads
 * [Community Call](https://docs.google.com/document/d/1xI437hHk8TPrxNfATXll5ypSf83MCyBTbj97oMI4x6k)
 * [Software Call](https://docs.google.com/document/d/1YSd3xURvuhR14FqsJk4hDdbsgEBUN14JdxG07xSFeJM)
